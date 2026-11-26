@@ -3,9 +3,9 @@
 Data Advisor at Sicredi  
 IT Professor at UniAteneu  
 
-Data Analysis | Data Science  
+Data Science | AI/ML Engineer | Data Analysis
 
-Python | SQL | Power BI  
+Python | SQL | Databricks | Copilot Studio | Github Copilot 
 
 [LinkedIn](https://www.linkedin.com/in/brunojeronimo)  
 [Instagram](https://www.instagram.com/obrunojeronimo/)
